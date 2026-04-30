@@ -8,14 +8,25 @@
 </p>
 <br>
   <h2 align="center">
-    Delorian Pro — Institutional Website
+    Delorian Pro — Institutional Website 
+  </h2>
+  
+<br>
+<br>
+
 
 ## 🔗 Live Site
 [Visit the website](https://www.delorianpro.com)
 
+<br>
+<br>
+
 ## 📋 About the Project
 Institutional website developed end-to-end for Delorian, 
 covering everything from visual prototyping to full implementation.
+
+<br>
+<br>
 
 ## 📸 Screenshots
 <div align="center">
@@ -23,12 +34,18 @@ covering everything from visual prototyping to full implementation.
   <img src="https://res.cloudinary.com/dxijjbby3/image/upload/v1777509311/Captura_de_tela_de_2026-04-29_21-29-58_jnjn45.png" width="49%">
 </div>
 
+<br>
+<br>
+
 ## 🛠️ Technologies Used
 - React.js / Next.js
 - TypeScript
 - HTML & CSS
 - Supabase (database integration)
 - Figma (prototyping)
+
+<br>
+<br>
 
 ## ✅ My Responsibilities
 - Visual prototyping and UI design in Figma
