@@ -22,8 +22,12 @@
 <br>
 
 ## 📋 About the Project
-Institutional website developed end-to-end for Delorian, 
-covering everything from visual prototyping to full implementation.
+Institutional website developed end-to-end for **Delorian Pro**, 
+a company specialized in electronic gate automation and maintenance, 
+offering services such as alarms, intercoms, social doors, 
+anti-burglary locks, sensors, barriers, and automatic gates.
+The project covers service presentation, contact channels 
+and database-integrated forms.
 
 <br>
 <br>
